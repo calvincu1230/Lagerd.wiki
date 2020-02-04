@@ -1,4 +1,4 @@
-# Users
+## Users
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -8,3 +8,38 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+## Posts/Check-ins
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign key |
+| body        | string    | not null                       |
+| beer_id     | integer   | not null, indexed, foreign key |
+| score       | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+## Beers
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| name        | string    | not null, indexed, foreign key |
+| brewery_id  | integer   | not null, indexed, foreign key |
+| img_url     | string    | not null                       |
+| abv         | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+## Comments
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| id               | integer   | not null, primary key          |
+| body             | text      | not null                       |
+| Post/Check_in id | integer   | not null, indexed, foreign key |
+
+## Toasts
+| column name | data type | details                                        |
+|-------------|-----------|------------------------------------------------|
+| id          | integer   | not null, primary key                          |
+| user_id     | integer   | not null, indexed, foreign key unique per user |
