@@ -4,7 +4,7 @@ Welcome to the Lagerd wiki!
 [Lagerd Live](https://lagerd.herokuapp.com/)
 
 * MVP list
-* Schema
+* [Schema](https://github.com/calvincu1230/Lagerd/wiki/MVP-Page)
 * Sample State
 * Frontend routes and components
 * Backend routes
