@@ -12,7 +12,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## Posts/Check-ins
+## Checkins
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -39,7 +39,7 @@
 |------------------|-----------|--------------------------------|
 | id               | integer   | not null, primary key          |
 | body             | text      | not null                       |
-| Post/Check_in id | integer   | not null, indexed, foreign key |
+| Checkin_id       | integer   | not null, indexed, foreign key |
 | created_at       | datetime  | not null                       |
 | updated_at       | datetime  | not null                       |
 
