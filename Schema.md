@@ -37,9 +37,13 @@
 | id               | integer   | not null, primary key          |
 | body             | text      | not null                       |
 | Post/Check_in id | integer   | not null, indexed, foreign key |
+| created_at       | datetime  | not null                       |
+| updated_at       | datetime  | not null                       |
 
 ## Toasts
 | column name | data type | details                                        |
 |-------------|-----------|------------------------------------------------|
 | id          | integer   | not null, primary key                          |
 | user_id     | integer   | not null, indexed, foreign key unique per user |
+| created_at  | datetime  | not null                                       |
+| updated_at  | datetime  | not null                                       |
