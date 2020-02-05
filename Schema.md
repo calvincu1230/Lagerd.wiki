@@ -31,6 +31,7 @@
 | name        | string    | not null, indexed, foreign key |
 | brewery_id  | integer   | not null, indexed, foreign key |
 | img_url     | string    | not null                       |
+| style       | string    | not null                       |
 | abv         | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
