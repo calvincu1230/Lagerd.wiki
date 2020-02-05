@@ -11,7 +11,6 @@
           toasts: [1,2],
           comments: []
         },
-
         2: {
           id: 2,
           body: "WOW! This is AMAZING!",
@@ -21,7 +20,6 @@
           toasts: [1,2],
           comments: [2]
         },
-
         3: {
           id: 3,
           body: "Had to try it for myself!",
@@ -32,7 +30,6 @@
           comments: [1,3]
         }
       },
-
       users: {
         1: {
           id: 1,
@@ -51,7 +48,6 @@
           commentIds: [2, 3]
         }
       },
-
       beers: {
         1: {
           id: 1,
@@ -83,7 +79,6 @@
           breweryId: 1,
           checkinIds: []
         }
-        
       },
       breweries: {
         1: {
@@ -122,16 +117,13 @@
         }
       }
     },
-
     ui: {
       loading: true/false
     },
-
     errors: {
       login: ["Incorrect username/password combination"],
       newBeerForm: ["Beer Form body can't be blank"]
     },
-
     session: { currentUserId: 1 }
 }
 ```
