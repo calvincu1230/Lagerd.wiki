@@ -1,3 +1,4 @@
+```json
 {
   entities: {
     checkins: {
@@ -96,3 +97,4 @@
 
     session: { current_user_id: 1 }
 }
+```
