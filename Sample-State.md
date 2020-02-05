@@ -1,12 +1,12 @@
-```json
+``` 
 {
     entities: {
       checkins: {
         1: {
           id: 1,
           body: "forgot to check this in yesterday",
-          author_id: 1,
-          beer_id: 2,
+          authorId: 1,
+          beerId: 2,
           rating: 3.5,
           toasts: [1,2],
           comments: []
@@ -15,8 +15,8 @@
         2: {
           id: 2,
           body: "WOW! This is AMAZING!",
-          author_id: 2,
-          beer_id: 1,
+          authorId: 2,
+          beerId: 1,
           rating: 4.5,
           toasts: [1,2],
           comments: [2]
@@ -25,8 +25,8 @@
         3: {
           id: 3,
           body: "Had to try it for myself!",
-          author_id: 2,
-          beer_id: 2,
+          authorId: 2,
+          beerId: 2,
           rating: 4.0,
           toasts: [1],
           comments: [1,3]
@@ -37,39 +37,42 @@
         1: {
           id: 1,
           username: "beerczar",
-          image_url: "23asd02dfsdf.jpg"
+          imageUrl: "23asd02dfsdf.jpg"
         },
         2: {
           id: 3,
           username: "brewdude",
-          image_url: "my_face.jpg"
+          imageUrl: "my_face.jpg"
         }
       },
 
       beers: {
         1: {
           id: 1,
+          authorId: 1,
           name: "Coffee Stout",
-          image_url: "that_beer.jpg",
+          imageUrl: "that_beer.jpg",
           style: "Stout",
           abv: "4.5%",
-          brewery_id: 1
+          breweryId: 1
         },
         2: {
           id: 2,
+          authorId: 1,
           name: "Hop Bomb",
-          image_url: "this_beer.jpg",
+          imageUrl: "this_beer.jpg",
           style: "IPA",
           abv: "6.0%",
-          brewery_id: 2
+          breweryId: 2
         },
         3: {
           id: 3,
+          authorId: 2,
           name: "Sour Power",
-          image_url: "other_beer.jpg",
+          imageUrl: "other_beer.jpg",
           style: "Sour",
           abv: "5.2%",
-          brewery_id: 1
+          breweryId: 1
         }
         
       },
@@ -77,13 +80,13 @@
         1: {
           id: 1,
           name: "Other Half",
-          image_url: "brewery1.jpg",
+          imageUrl: "brewery1.jpg",
           location: "Brooklyn, NY"
         },
         2: {
           id: 2,
           name: "Maine Beer Co",
-          image_url: "brewery2.jpg",
+          imageUrl: "brewery2.jpg",
           location: "Portland, Maine"
         }
       },
@@ -91,20 +94,20 @@
         1: {
           id: 1,
           body: "I told you!",
-          checkin_id: 3,
-          author_id: 1
+          checkinId: 3,
+          authorId: 1
         },
         2: {
           id: 2,
           body: "I gotta try it",
-          checkin_id: 2,
-          author_id: 3
+          checkinId: 2,
+          authorId: 3
         },
         3: {
           id: 3,
           body: "Great call! I loved it!",
-          checkin_id: 3,
-          author_id: 3
+          checkinId: 3,
+          authorId: 3
         }
       }
     },
@@ -115,9 +118,9 @@
 
     errors: {
       login: ["Incorrect username/password combination"],
-      new_beer_form: ["Beer Form body can't be blank"]
+      newBeerForm: ["Beer Form body can't be blank"]
     },
 
-    session: { current_user_id: 1 }
+    session: { currentUserId: 1 }
 }
 ```
