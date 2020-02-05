@@ -37,12 +37,18 @@
         1: {
           id: 1,
           username: "beerczar",
-          imageUrl: "23asd02dfsdf.jpg"
+          imageUrl: "23asd02dfsdf.jpg",
+          checkinIds: [1],
+          authoredBeers: [1, 2],
+          commentIds: [1]
         },
         2: {
           id: 3,
           username: "brewdude",
-          imageUrl: "my_face.jpg"
+          imageUrl: "my_face.jpg",
+          checkinIds: [2, 3],
+          authoredBeers: [3],
+          commentIds: [2, 3]
         }
       },
 
@@ -54,7 +60,8 @@
           imageUrl: "that_beer.jpg",
           style: "Stout",
           abv: "4.5%",
-          breweryId: 1
+          breweryId: 1,
+          checkinIds: [2]
         },
         2: {
           id: 2,
@@ -63,7 +70,8 @@
           imageUrl: "this_beer.jpg",
           style: "IPA",
           abv: "6.0%",
-          breweryId: 2
+          breweryId: 2,
+          checkinIds: [1, 3]
         },
         3: {
           id: 3,
@@ -72,7 +80,8 @@
           imageUrl: "other_beer.jpg",
           style: "Sour",
           abv: "5.2%",
-          breweryId: 1
+          breweryId: 1,
+          checkinIds: []
         }
         
       },
@@ -81,13 +90,15 @@
           id: 1,
           name: "Other Half",
           imageUrl: "brewery1.jpg",
-          location: "Brooklyn, NY"
+          location: "Brooklyn, NY",
+          beerIds: [1, 3]
         },
         2: {
           id: 2,
           name: "Maine Beer Co",
           imageUrl: "brewery2.jpg",
-          location: "Portland, Maine"
+          location: "Portland, Maine",
+          beerIds: [2]
         }
       },
       comments: {
