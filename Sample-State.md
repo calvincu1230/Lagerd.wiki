@@ -1,14 +1,15 @@
 ```json
 {
-  entities: {
-    checkins: {
+    entities: {
+      checkins: {
         1: {
           id: 1,
           body: "forgot to check this in yesterday",
           author_id: 1,
           beer_id: 2,
           rating: 3.5,
-          toasts: [1,2]
+          toasts: [1,2],
+          comments: []
         },
 
         2: {
@@ -17,7 +18,8 @@
           author_id: 2,
           beer_id: 1,
           rating: 4.5,
-          toasts: [1,2]
+          toasts: [1,2],
+          comments: [2]
         },
 
         3: {
@@ -26,7 +28,8 @@
           author_id: 2,
           beer_id: 2,
           rating: 4.0,
-          toasts: [1]
+          toasts: [1],
+          comments: [1,3]
         }
       },
 
@@ -82,6 +85,26 @@
           name: "Maine Beer Co",
           image_url: "brewery2.jpg",
           location: "Portland, Maine"
+        }
+      },
+      comments: {
+        1: {
+          id: 1,
+          body: "I told you!",
+          checkin_id: 3,
+          author_id: 1
+        },
+        2: {
+          id: 2,
+          body: "I gotta try it",
+          checkin_id: 2,
+          author_id: 3
+        },
+        3: {
+          id: 3,
+          body: "Great call! I loved it!",
+          checkin_id: 3,
+          author_id: 3
         }
       }
     },
