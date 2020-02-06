@@ -7,4 +7,4 @@ Welcome to the Lagerd wiki!
 * [Schema](https://github.com/calvincu1230/Lagerd/wiki/Schema)
 * [Sample State](https://github.com/calvincu1230/Lagerd/wiki/Sample-State)
 * [Front End Routes and Components](https://github.com/calvincu1230/Lagerd/wiki/Front-End-Routes-and-Components)
-* [Backend Routes](https://github.com/calvincu1230/Lagerd/wiki/Backend-Routes
+* [Backend Routes](https://github.com/calvincu1230/Lagerd/wiki/Backend-Routes)
