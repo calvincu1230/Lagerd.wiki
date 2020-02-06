@@ -7,7 +7,7 @@
 
 ## Main Component Renders
 * /
-  * Check site when logged out, haven't done that in forever
+  * Home site when not logged in with information about app/site, redirects to feed if logged in
 * /feed
   * checkinForm
 * /signup
