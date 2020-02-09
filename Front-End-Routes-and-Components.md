@@ -8,13 +8,13 @@
 ## Main Component Renders
 * /
   * Home site when not logged in with information about app/site, redirects to feed if logged in
-* /feed
+* /feed (Protected)
   * Has all recent checkins
   * CheckInIndexContainer, CheckInIndex, CheckinIndexItem
 * /signup (Auth)
   * Redirects from all pages except (/, feed, show pages) when not logged in
   * SessionForm
-* /login (Protected)
+* /login
   * Login button or top form on header unless logged in
   * SessionForm
 * /users/:userId
