@@ -12,7 +12,7 @@
   * Has all recent checkins
   * CheckInIndexContainer, CheckInIndex, CheckinIndexItem
 * /signup (Auth)
-  * Redirects from all pages except (/, feed, show pages) when not logged in
+  * Redirects from all pages except: (/, show pages) when not logged in
   * SessionForm
 * /login
   * Login button or top form on header unless logged in
@@ -25,7 +25,7 @@
 * /users/:userId/edit
   * UserEditForm
     * Can only edit their own profile.
-* /user/:user_id/checkin/:checkin_id
+* /user/:user_id/checkin/:checkinId
   * CheckinShow
     * Shows a more detail page for a specific checkin.
 * /beer/:beerId
