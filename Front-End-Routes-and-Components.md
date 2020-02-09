@@ -8,7 +8,6 @@
 ## Main Component Renders
 * /
   * Home site when not logged in with information about app/site, redirects to feed if logged in
-  * 
 * /feed
   * Has all recent checkins
   * CheckInIndexContainer, CheckInIndex, CheckinIndexItem
@@ -33,8 +32,15 @@
   * BeerShow
   * Modal CheckinForm
 * /beers/new (Protected)
-  * beerForm
+  * BeerForm
+* /beer/:beerId/edit
+  * BeerEditForm
 * /breweries/:breweryId
   * BreweryShow
 * /breweries/new (Protected)
   * BreweryForm
+* /breweries/:breweryId/edit (Protected)
+  * BreweryEditForm
+* /breweries/:breweryId/beers
+  * BreweryBeerIndex
+    * BreweryBeerItems
