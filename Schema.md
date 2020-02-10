@@ -4,6 +4,7 @@
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
+| birth_date      | date      | not null
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
 | image_url       | string    | not null                  |
