@@ -27,7 +27,6 @@
 * GET `/api/breweries/:id` - Gets information for a Breweries show page.
 * GET `/api/breweries/:breweryId/beers` - Gets information for all beers made by a Brewery.
 * GET `/api/breweries/:breweryId/checkins` - Gets information for all checkins of beers made by a Brewery.
-* POST `/api/breweries` - Creates a new Brewery.
 ### comments
 * GET `/api/comments` - Returns all information for all Comments.
 * GET `/api/comments/:id` - Returns information for one Comment.
