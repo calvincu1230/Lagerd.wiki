@@ -2,8 +2,8 @@
 * Root
   * App
     * `Nav Component`
-    * `Main Component` depending on current route/login status
-    * `Footer` (Probably always same info, maybe my job sites)
+    * `Main Component` 
+    * `Footer` 
 
 ## Main Component Renders
 * /
