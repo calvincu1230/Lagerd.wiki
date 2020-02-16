@@ -37,8 +37,6 @@
   * `BeerEditForm`
 * /breweries/:breweryId
   * `BreweryShow`
-* /breweries/new (Protected)
-  * `BreweryForm`
 * /breweries/:breweryId/edit (Protected)
   * `BreweryEditForm`
 * /breweries/:breweryId/beers
