@@ -7,7 +7,7 @@
 ### 3.  Drinks CRUD (2 Days, 2/13/20)
 * Users can visit a specific User/Beer/Brewery Show page
 * Users can visit an index page which will show a feed of all checkins
-* Users can add/update new Breweries/Beers
+* Users can add/update new Beers
 * Setup AWS for hosting uploaded images.
 ### 4.  Checkins(2 days, 2/17/20)
 * Logged in Users can post a checkin for a beer.
